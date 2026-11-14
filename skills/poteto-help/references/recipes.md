@@ -1,0 +1,53 @@
+# Prompts worth copying
+
+Follow the [Capy runtime contract](../../../docs/capy-runtime.md). Invoke bundle skills with `$name`; their files are under `skills/<name>/SKILL.md`. These are prompts the user can choose to send, not standing grants to publish or merge.
+
+Swap in the real paths, skills, and done checks. Informal wording works.
+
+## Understand
+
+- `$poteto-mode read <thread> with its transcript. restate the underlying issue in your own words, in plain english. do not message its agent or change code.`
+- `$in-your-own-words <long or messy ask>`
+- `$sharpen <the prompt you're about to send>`
+- `$poteto-mode investigate why <symptom>. give me what we know, what data you used, and your best hypotheses. don't change any code yet.`
+- `use $how to understand <subsystem>. then use $why to find out why it broke recently.`
+- `$recall my work on <topic> from last week, then read <issue>.`
+- `$teach me why you implemented it this way and not <other way>. what did you trade off?`
+- `$poteto-mode take over this branch. read the decision log, find what's done, and continue. don't redo finished work.`
+
+## Build
+
+- Bug: `$poteto-mode <symptom>. repro first, then fix and verify.`
+- Bug in an app: `$poteto-mode repro this with $verify-<app>. if it repros on main, fix it and show me a video as proof.`
+- Bug with a cheap test: `$poteto-mode repro <bug> first. if there's a cheap test path, $tdd it. then fix and rerun.`
+- Feature: `$poteto-mode add <behavior>. <current output> stays byte-identical. verify both.`
+- Refactor: `$poteto-mode move <code> into one module, zero behavior change. record the current output first and prove it's unchanged after.`
+- Perf: `$poteto-mode <operation> takes <time> on <fixture>. trace it, fix the measured cause, show me before and after.`
+
+## Design and plan
+
+- `$poteto-mode prototype a few options for <feature>. take screenshots or videos for me to compare.`
+- `$poteto-mode we need <feature>. $architect it first, and answer open questions with prototypes. let me review before proceeding.`
+- `$poteto-mode write a tutorial for how i would use <new package> first. then $teach me why it beats the current one.`
+- `ask $arena for a second opinion on this thread and our approach.`
+- `$poteto-mode turn this design into a plan. small verifiable PRs, each with its own verification steps.`
+- `$poteto-mode plan the migration of <library> to <target>. small verifiable PRs. the result must match the original exactly, bugs included.`
+
+## Review and ship
+
+- `$interrogate the whole branch, but skeptically. don't change anything yet. no nitpicks unless it's a real bug or regression.` Read the Dropped list too.
+- `$create-formal-verification-skill prove <property> holds in <module>, even when <steps> interleave or retry.` After merges or refactors in that code: `$maintain-formal-verification-skill`.
+- `$swarm check every package under <dir> against its check script at <SHA>. one worker per package. isolate any check that writes artifacts. one evidence-backed report.`
+- `$poteto-mode open the pr. small ordered commits, evidence in the description.`
+- `$poteto-mode babysit this pr. fix valid defects and get it merge-ready. do not merge or enable auto-merge.` For status only: `$poteto-mode check on pr <number>. anything outstanding?`
+- `$poteto-mode merge this named stack after checks, behavior, reviews, and dependencies are verified. stop at the first unsafe layer.`
+
+## Away and back
+
+- `$poteto-mode I’m stepping away. <goal> in an isolated worktree off <base>. done means <checks>. keep a decision log. you may commit and open a PR, but do not merge or enable auto-merge. continue on automatic callbacks; wait only for real external operations. stop at <budget> or a genuine blocker and report what remains.`
+- `$show-me-your-work catch me up on what you did last night.` Read its Attention section first.
+- `$ketchup` catches you up on this chat since your last message and lists every call that waits on you.
+- `$poteto-mode full autopilot on this queue. each item is independent. finish means <checks>. do not publish or merge without my explicit grant.`
+- `$poteto-mode autopilot these changes, but don't merge. i'll land them.`
+- `$reflect propose skill edits from what we learned so the next run does not repeat it. do not change AGENTS.md or Drive instructions.` Approve only edits that change a future decision.
+- `$bro` restates the last reply in plain words.
