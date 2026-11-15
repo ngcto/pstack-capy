@@ -122,6 +122,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     console.error(result.errors.join('\n'));
     process.exitCode = 1;
   } else {
-    console.log(`Valid pstack-capy plugin: ${result.skills} skills, ${result.files} files, ${result.bytes} bytes`);
+    console.log(`Valid pstack plugin: ${result.skills} skills, ${result.files} files, ${result.bytes} bytes`);
   }
 }

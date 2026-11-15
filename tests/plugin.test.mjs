@@ -72,5 +72,7 @@ test('the complete plugin is discoverable with valid local references', async ()
   assert.deepEqual(result.errors, []);
   assert.ok(result.skills > 0);
   const manifest = JSON.parse(await readFile(resolve(path, 'plugin.json'), 'utf8'));
-  assert.equal(manifest.name, 'pstack-capy');
+  assert.equal(manifest.name, 'pstack');
+  assert.equal(manifest.extensions['ai.capy'].displayName, 'pstack');
+  assert.equal(manifest.repository, 'https://github.com/ngcto/pstack-capy');
 });

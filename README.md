@@ -1,4 +1,4 @@
-# pstack-capy
+# pstack
 
 Capy's engineering workflows help you understand a system, choose a design, implement with deliberate parallelism, and prove the result. The goal is less code with stronger evidence.
 

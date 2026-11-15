@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "pstack-capy",
+  "name": "pstack",
   "version": "1.0.0",
   "description": "Capy's engineering workflows for deliberate design, parallel implementation, evidence-backed verification, and reliable delivery.",
   "author": { "name": "Capy" },
@@ -10,7 +10,7 @@
   "keywords": ["capy", "engineering", "workflows", "subagents", "verification", "principles"],
   "extensions": {
     "ai.capy": {
-      "displayName": "pstack-capy",
+      "displayName": "pstack",
       "icon": "icon.svg"
     }
   }
