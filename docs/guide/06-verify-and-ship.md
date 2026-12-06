@@ -6,7 +6,7 @@ State the finish condition before building. “The test suite passes” is too w
 
 For a performance claim, read `$benchmark-checklist` before trusting the number. Identify the limiting resource, hold inputs steady, separate setup from the measured region, and rule out work accidentally omitted by the change.
 
-For a safety property, use `$create-formal-verification-skill` to choose a bounded model and a real checker. `$maintain-formal-verification-skill` tracks the model's assumptions and drift. `$statechart` makes checked TLA+ behavior and shortest failure paths visible. A bounded proof is precise about its scope and does not claim production coverage it cannot establish.
+For a safety property, use `$create-formal-verification-skill` to choose a bounded model and a real checker. `$maintain-formal-verification-skill` tracks the model's assumptions and drift. `$statechart` makes checked behavior visible: a TLA+ model with the shortest path to each rule break, or a Lean 4 proof with its lemma graph, proof tree, gaps, and unproven steps. A bounded proof is precise about its scope and does not claim production coverage it cannot establish.
 
 Open a PR only when asked. Use Capy's PR creation tool with the correct repository, base, title, and evidence. For meaningful UI changes, attach a screenshot or recording to the user-facing result and publish public-safe evidence for the PR through Capy's asset tool.
 

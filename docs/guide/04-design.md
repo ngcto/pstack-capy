@@ -1,6 +1,6 @@
 # Explore the design before building it
 
-Use `$architect` when a boundary, data model, or API deserves competing designs. Give each runner the same problem, constraints, and acceptance criteria. Compare the results against the task rather than choosing the longest proposal.
+Use `$architect` when a boundary, data model, or API deserves more than one shape. It traces every system the change touches, sketches two different shapes with their types, signatures, and module boundaries, and picks the one where each piece of state has one owner and callers need to know least. If the same workaround keeps coming back, it redesigns instead of patching around it.
 
 Use `$arena` to compare concrete attempts. Keep competing writers isolated, evaluate against a shared baseline, and inspect any grafted changes before accepting them. Use `$swarm` to partition coverage, explore independent hypotheses, or run a controlled race. Specify what each worker owns so repeated work is deliberate rather than accidental.
 

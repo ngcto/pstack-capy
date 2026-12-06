@@ -9,6 +9,7 @@ Swap in the real paths, skills, and done checks. Informal wording works.
 - `$poteto-mode read <thread> with its transcript. restate the underlying issue in your own words, in plain english. do not message its agent or change code.`
 - `$in-your-own-words <long or messy ask>`
 - `$sharpen <the prompt you're about to send>`
+- `$reframe <what you're building, in your own words>`
 - `$poteto-mode investigate why <symptom>. give me what we know, what data you used, and your best hypotheses. don't change any code yet.`
 - `use $how to understand <subsystem>. then use $why to find out why it broke recently.`
 - `$recall my work on <topic> from last week, then read <issue>.`
@@ -35,6 +36,7 @@ Swap in the real paths, skills, and done checks. Informal wording works.
 
 ## Review and ship
 
+- `$no-prose <dir or repo>` audits agent-facing markdown, encodes enforceable rules in code and lints, and prunes the rest by blinded ablation.
 - `$interrogate the whole branch, but skeptically. don't change anything yet. no nitpicks unless it's a real bug or regression.` Read the Dropped list too.
 - `$create-formal-verification-skill prove <property> holds in <module>, even when <steps> interleave or retry.` After merges or refactors in that code: `$maintain-formal-verification-skill`.
 - `$swarm check every package under <dir> against its check script at <SHA>. one worker per package. isolate any check that writes artifacts. one evidence-backed report.`

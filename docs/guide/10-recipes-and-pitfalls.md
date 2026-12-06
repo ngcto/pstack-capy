@@ -26,6 +26,6 @@ State the missed constraint and the expected observable behavior. Ask the agent 
 
 ## Avoid common failure modes
 
-Do not use a fresh cloud worker for unpushed local state. Do not let several workers commit in the same tree. Do not confuse a passing check with the intended behavior, a pending review with approval, or a plan with an operation that has actually started. Do not keep polling for a callback already routed to the thread.
+Do not use a fresh cloud worker for unpushed local state. Do not let several workers commit in the same tree. Do not confuse a passing check with the intended behavior, a pending review with approval, or a plan with an operation that has actually started. Do not keep polling for a callback already routed to the thread. Do not enumerate skills in the prompt, because the playbook already sequences them and a hand-written list reorders or drops steps.
 
 When the same failure survives several fixes, test the shared premise. When access is missing, name the exact access needed. When a workflow genuinely needs a product decision, ask one concrete question instead of inventing the answer.

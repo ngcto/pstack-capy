@@ -50,6 +50,8 @@ Give a real recommendation. Say no when the proposed scope does not earn its cos
 
 Default every role to the inherited model. Explicitly read `.pstack-capy/models.json` at the active repository root when it exists. This is skill runtime data, not automatically loaded instructions. `$setup-pstack-capy` configures it. Apply only currently exposed model IDs, supported reasoning levels, and supported mode flags. Model IDs and reasoning are separate fields. Omit `model` to inherit; only override when the user asked or the task clearly justifies a different model.
 
+Every kickoff you write for a worker starts with `Read <absolute path>/worker.md before anything else.`, pointing at [worker.md](worker.md) beside this file. Those standing rules reach a worker no other way, and the rest of the kickoff carries the goal, the task, and the absolute path to this file or a role brief.
+
 Create drafts with `tools.subagent.create`, then start them with `tools.subagent.start`, or supply `start` on creation. Every start explicitly chooses `machine: "shared"`, `"fresh"`, `"device"`, or a named device selector. Shared readers see uncommitted state. Isolated writers use fresh machines or device worktrees. A fresh machine sees pushed upstream state, not the parent's local files or branches. Same-machine writers must own disjoint paths, and only one agent commits at a time.
 
 Each brief includes the goal, exact scope, base branch, relevant files and role brief, constraints, acceptance evidence, publishing authority, and expected report. A child starts from its brief alone. Attach files or transfer them when crossing machines; a local path in prose does not copy anything.
@@ -93,7 +95,6 @@ Read the selected file in `playbooks/` before acting and keep its ordered steps 
 | Clear PR review and CI | babysit.md |
 | Independently verify and explicitly authorized landing | shipping.md |
 | Drive one task to a checkable predicate | autonomous-run.md |
-| Coordinate a standing multi-unit program | orchestrate.md |
 | Independent PR queue with explicit merge authority | autopilot-full.md |
 | Build and verify a queue for operator handoff | autopilot-stack.md |
 | Recover prior thread state | session-pickup.md |
@@ -102,5 +103,5 @@ Read the selected file in `playbooks/` before acting and keep its ordered steps 
 | Audit disk and safely prune worktrees or simulators | worktree-cleanup.md |
 | Authorized publication after implementation | opening-a-pr.md |
 
-Use `$figure-it-out` for an ambitious one-off run with no suitable playbook. Orchestrate owns a standing program. Opening a PR is conditional on publishing authority, not an automatic final step.
+Use `$figure-it-out` for an ambitious one-off run with no suitable playbook. A standing multi-unit program is a fleet the user asks for, run from the Delegation section with one owner per PR. Opening a PR is conditional on publishing authority, not an automatic final step.
 

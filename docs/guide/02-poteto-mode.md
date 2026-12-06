@@ -4,6 +4,10 @@
 
 A useful prompt includes the outcome, the relevant surface or subsystem, hard constraints, the proof you need, and delivery permissions. Specify what must stay unchanged. Leave the agent room to choose implementation details that evidence can settle.
 
+When you cannot name what you want, run `$reframe` on your own description and files first. It returns the expert terms for the problem, each with a real project that uses it, and rewrites your description with them.
+
+Do not enumerate skills in the prompt ("use `$architect`, then `$arena`"). The playbook already sequences them, and a hand-written list tends to reorder or drop steps it would keep. Name a skill only to override a default.
+
 ```text
 $poteto-mode Add keyboard navigation to the picker. Keep the pointer behavior
 unchanged. Verify focus, selection, and dismissal in the browser. Open a PR.

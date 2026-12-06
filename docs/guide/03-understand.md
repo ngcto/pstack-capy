@@ -1,8 +1,8 @@
 # Understand before changing code
 
-Use `$how` for the live mechanism. It separates exploration from explanation, follows the relevant entry points and state transitions, and returns file and symbol evidence. Ask for a trace narrow enough to verify.
+Use `$how` for the live mechanism. It sends one read-only reader through the code and returns the architecture, the runtime flow, and the non-obvious parts, with file and symbol evidence. Ask for a trace narrow enough to verify.
 
-Use `$why` for the decisions behind that mechanism. It searches the evidence sources available to the thread, such as git history, issues, design documents, discussions, and observability. A missing record stays unknown; it is not permission to invent intent. `$teach` combines mechanism and rationale into an explanation for a person.
+Use `$why` for the decisions behind that mechanism. It answers from the record, not the code: the commits and PR discussions that introduced the code and each later change, then other sources available to the thread when that trail is thin. A missing record stays unknown; it is not permission to invent intent. `$teach` combines mechanism and rationale into an explanation for a person.
 
 ```text
 $how Trace a saved search from the submit handler to the next page load.

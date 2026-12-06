@@ -19,14 +19,16 @@ Read the existing JSON if present. Preserve valid user-selected role overrides. 
 
 Ask which roles need overrides. Inheritance is the default, including panel members and prose roles. Explain the budget choices as reasoning targets, not model names.
 
-- Small targets medium reasoning.
-- Medium targets high reasoning.
-- Large targets xhigh reasoning.
-- Unlimited targets max reasoning.
+- Small targets the default effort lowered two steps.
+- Medium targets the default effort lowered one step.
+- Large keeps each role's default effort.
+- Unlimited raises it toward the highest level the platform exposes.
+
+A role's default effort comes from this skill's own defaults, so a budget moves the target, not the model. A line whose role no longer appears below, such as `how-explorer` or `why-investigators`, is from a retired role: show it and ask before dropping it.
 
 A budget does not change the parent's model or justify an override by itself. For an explicitly selected model, choose the highest supported effort at or below the target and show the actual result. If none qualifies, ask. Preserve a supported explicit reasoning choice the user wants to keep. Fast mode is separate, opt-in, and offered only when the model exposes it.
 
-Roles include `feature`, `refactoring`, `bug-fix`, `perf-issue`, `hillclimb`, `judgment-and-prose`, `hardest-tasks`, `how-explorer`, `how-explainer`, `why-investigators`, `why-synthesizer`, `reflect-tooling`, `reflect-judgment`, `arena-runners`, `arena-cross-judge-pool`, `swarm-workers`, `architect-runners`, and `interrogate-reviewers`. A panel value is an array; its length is the number of members, and a null entry still counts as one inherited member. A cross-judge pool is an ordered pool for one independent judge, not a fan-out count. When no configured candidate meets a workflow's independence constraint, use an inherited independent reviewer or ask for a valid choice, without inventing a model.
+Roles include `feature`, `refactoring`, `bug-fix`, `perf-issue`, `hillclimb`, `judgment-and-prose`, `eval-dispatch`, `arena-runners`, `arena-cross-judge-pool`, `swarm-workers`, and `interrogate-reviewers`. A panel value is an array; its length is the number of members, and a null entry still counts as one inherited member. A cross-judge pool is an ordered pool for one independent judge, not a fan-out count. When no configured candidate meets a workflow's independence constraint, use an inherited independent reviewer or ask for a valid choice, without inventing a model.
 
 The optional Benny automation roles are `benny-triage`, `benny-reproduce`, `benny-code`, and `benny-media-review`. Each is a single model object or null. Read `$setup-benny` for how automation pins and worker roles consume them.
 

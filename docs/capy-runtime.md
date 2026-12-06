@@ -14,7 +14,7 @@ Use root or nested `AGENTS.md` for repository instructions. Use a scoped Drive `
 
 Draft and start workers with `tools.subagent.create` and its `start` object, or `tools.subagent.start`. Select placement explicitly. `shared` sees current uncommitted work, `device` creates an isolated worktree on the current paired device, and `fresh` starts from pushed repository state on a cloud machine. A read-only brief is a scope instruction, not a separate tool mode. Never assume a fresh worker can see local files or unpushed commits.
 
-Pass the goal, file ownership, relevant paths, acceptance criteria, and the applicable role brief from [roles](roles/poteto-agent.md). Inspect the returned `started` and `rejected` lists. An unstaged draft has not started work. Track workers by the dotted paths Capy returns, not machine identifiers.
+Every kickoff you write starts with `Read <absolute path>/worker.md before anything else.`, naming [worker.md](../skills/poteto-mode/worker.md) beside the mode skill. Pass the goal, file ownership, relevant paths, acceptance criteria, and the applicable role brief from [roles](roles/poteto-agent.md). Inspect the returned `started` and `rejected` lists. An unstaged draft has not started work. Track workers by the dotted paths Capy returns, not machine identifiers.
 
 Omit `model` to inherit. Set `model_id`, `reasoning_mode`, and supported `modes` only when the person requests a model or the role clearly needs a different one. Use model IDs and effort levels actually exposed in the session. Do not encode reasoning or speed into a model ID. If a configured model is unavailable, report it and use the workflow's documented inheritance fallback, unless the person requires that exact model.
 
