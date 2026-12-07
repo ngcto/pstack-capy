@@ -26,14 +26,14 @@ No service credentials are needed for the plugin itself. Capy uses the integrati
 | --- | --- |
 | Route a task through a rigorous playbook | `$poteto-mode` |
 | Configure role models and reasoning budgets | `$setup-pstack-capy` |
-| Find the right workflow or improve a prompt | `$poteto-help`, `$sharpen`, `$in-your-own-words` |
+| Find the right workflow or improve a prompt | `$poteto-help`, `$sharpen`, `$reframe`, `$in-your-own-words` |
 | Understand behavior, history, or prior work | `$how`, `$why`, `$teach`, `$recall` |
 | Explore architecture or compare implementations | `$architect`, `$arena`, `$interrogate` |
 | Cover independent slices with parallel workers | `$swarm` |
 | Design a task-specific process | `$figure-it-out` |
 | Build and maintain runtime verification | `$create-verification-skill`, `$maintain-verification-skill` |
 | Prove modeled properties and explain failures | `$create-formal-verification-skill`, `$maintain-formal-verification-skill`, `$statechart` |
-| Improve code and writing | `$no-comments`, `$unslop`, `$technical-writing`, `$typescript-best-practices` |
+| Improve code and writing | `$no-comments`, `$unslop`, `$no-prose`, `$technical-writing`, `$typescript-best-practices` |
 | Measure responsibly or build through a failing test | `$benchmark-checklist`, `$tdd` |
 | Keep an auditable decision trail | `$show-me-your-work` |
 | Learn from a run or create a personal mode | `$reflect`, `$automate-me`, `$correct` |
@@ -56,7 +56,9 @@ Read the [guide](docs/guide/README.md), the [Capy runtime contract](docs/capy-ru
 
 ## Development
 
-Use Node.js 24 or newer. Bun runs the PR and plan tools. For the statechart suite's live TLA+ checks, put Java on `PATH` and set `TLA2TOOLS` to the absolute path of a `tla2tools.jar` installation. Without that variable, the suite reports its live-check skips separately.
+Use Node.js 24 or newer. Bun runs the PR and plan tools. For the statechart suite's live TLA+ checks, put Java on `PATH` and set `TLA2TOOLS` to the absolute path of a `tla2tools.jar` installation. For its Lean 4 proof checks, put `lean` and `lake` on `PATH`. Without those, the suite reports the skipped live checks separately.
+
+This repository tracks the upstream `pstack` plugin at [cursor/plugins](https://github.com/cursor/plugins). [docs/upstream.md](docs/upstream.md) records the synced commit and the adaptation rules a refresh must follow.
 
 ```bash
 npm ci

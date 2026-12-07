@@ -4,7 +4,7 @@ Install the published plugin from **Settings → MCP & plugins → From GitHub r
 
 Run `$setup-pstack-capy` if you want explicit models per role. It reads the models exposed in the current session, asks for a reasoning budget, and records your confirmed choices in `.pstack-capy/models.json`. The mode reads that file explicitly. Inherited roles follow the thread's model; explicit roles use separate model ID, reasoning, and speed fields.
 
-Choose a small or medium budget for routine work and reserve deeper reasoning for uncertain design, concurrency, or hard-to-observe failures. A panel's size affects cost independently of its reasoning level. Keep a diverse panel only when the competing viewpoints earn the extra work.
+Choose a small or medium budget for routine work and reserve deeper reasoning for uncertain design, concurrency, or hard-to-observe failures. A budget moves each role's effort relative to its default: small lowers it two steps, medium one, and large leaves it alone. Roles you never name keep their defaults, and a rerun converges on the choices you confirm instead of duplicating them. A panel's size affects cost independently of its reasoning level. Keep a diverse panel only when the competing viewpoints earn the extra work.
 
 If the project lacks a repeatable way to drive its real interface, use `$create-verification-skill`. If a bounded safety property deserves exhaustive checking, use `$create-formal-verification-skill`. Neither substitutes for the other.
 

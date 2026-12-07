@@ -61,6 +61,7 @@ The default answer is `$poteto-mode`, which runs most of the others when its ste
 | Do any non-trivial task with rigor | [`$poteto-mode`](../poteto-mode/SKILL.md) |
 | Check that the agent understood their goal and the problem before it starts | [`$in-your-own-words`](../in-your-own-words/SKILL.md) |
 | Get a prompt rewritten deeper, not bigger, before sending it: what a top professional would add, their raw material and methods, and an outside check. It returns the prompt and doesn't do the task | [`$sharpen`](../sharpen/SKILL.md) |
+| Learn the expert words for what they are building, from neighboring fields that solved the same problem, and get their description rewritten with them | [`$reframe`](../reframe/SKILL.md) |
 | Know how code works now, or where new code should live | [`$how`](../how/SKILL.md) |
 | Know why code is shaped this way, or where a number came from | [`$why`](../why/SKILL.md) |
 | Understand a change or subsystem, explained plainly | [`$teach`](../teach/SKILL.md) |
@@ -76,13 +77,14 @@ The default answer is `$poteto-mode`, which runs most of the others when its ste
 | Apply TypeScript rules to `.ts` or `.tsx` work | [`$typescript-best-practices`](../typescript-best-practices/SKILL.md) |
 | Strip comments before review, using a reviewer that didn't write them | [`$no-comments`](../no-comments/SKILL.md) |
 | Clean AI tells out of prose | [`$unslop`](../unslop/SKILL.md) |
+| Cut agent-facing markdown bloat: replace enforceable rules with code, types, lints, or tests, then prune the rest by blinded ablation | [`$no-prose`](../no-prose/SKILL.md) |
 | Write docs, an RFC, a README, a PR description, or a commit message to a standard | [`$technical-writing`](../technical-writing/SKILL.md) |
 | Hear the last reply again in plain words | [`$bro`](../bro/SKILL.md) |
 | Give agents a scripted way to drive the app and prove behavior | [`$create-verification-skill`](../create-verification-skill/SKILL.md) |
 | Bring a verification skill and its feature map back in line with the app | [`$maintain-verification-skill`](../maintain-verification-skill/SKILL.md) |
 | Formally verify a race, invariant, or other property that tests rarely reach | [`$create-formal-verification-skill`](../create-formal-verification-skill/SKILL.md) |
 | Bring a formal verification back in line after the code it covers changed, and learn whether a failure is drift or a bug | [`$maintain-formal-verification-skill`](../maintain-formal-verification-skill/SKILL.md) |
-| Show a PM or designer what the user sees as a chart checked by a TLA+ model, with the shortest path to each state that breaks a rule | [`$statechart`](../statechart/SKILL.md) |
+| Show a PM or designer what the user sees as a chart checked by a TLA+ model or a Lean 4 proof, with the shortest path to each state that breaks a rule and each step left unproven | [`$statechart`](../statechart/SKILL.md) |
 | Vet a performance number before reporting or acting on it | [`$benchmark-checklist`](../benchmark-checklist/SKILL.md) |
 | Run a large or cross-cutting change, or one to review after stepping away | [`$figure-it-out`](../figure-it-out/SKILL.md) |
 | Keep a decision log during a run, and review it afterward | [`$show-me-your-work`](../show-me-your-work/SKILL.md) |
@@ -102,7 +104,7 @@ Close calls:
 - `$architect` implements right after it settles the design. Add "with checkpoint" to review the design before it writes code.
 - `$interrogate` reviews the diff. `$blast-radius` looks for breakage outside the diff and proves the one fact that makes the change safe.
 - `$recall` rebuilds context across recent chats. `$ketchup` covers only this chat since the user's last message. Resuming one specific chat or branch is the Session pickup playbook.
-- `$figure-it-out` designs one rigorous run. The Orchestrate playbook runs a program that spans days and many PRs. The Autonomous run playbook drives one task to a finish condition.
+- `$figure-it-out` designs one rigorous run, including a program that spans days and many PRs. The Autonomous run playbook drives one task to a finish condition.
 
 Use only skills and tools present in this installation. For web interfaces use `tools.capy.browser`; for supported desktop applications read the built-in computer-use skill before using `tools.capy.computer`; for CLI checks use `tools.capy.bash`. A finite external follow-up uses `functions.wait`; recurring schedules or event-driven jobs use `tools.automation.create`, disabled unless the user asked to enable them. Platform callbacks for subagents and owned PRs are automatic, not polling jobs.
 
