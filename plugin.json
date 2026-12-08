@@ -1,17 +1,26 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pstack",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Capy's engineering workflows for deliberate design, parallel implementation, evidence-backed verification, and reliable delivery.",
-  "author": { "name": "Capy" },
+  "author": {
+    "name": "Capy"
+  },
   "homepage": "https://github.com/ngcto/pstack-capy",
   "repository": "https://github.com/ngcto/pstack-capy",
   "license": "MIT",
-  "keywords": ["capy", "engineering", "workflows", "subagents", "verification", "principles"],
+  "keywords": [
+    "capy",
+    "engineering",
+    "workflows",
+    "subagents",
+    "verification",
+    "principles"
+  ],
   "extensions": {
     "ai.capy": {
       "displayName": "pstack",
-      "icon": "icon.svg"
+      "icon": "icon.png"
     }
   }
 }
